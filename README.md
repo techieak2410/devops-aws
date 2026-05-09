@@ -71,7 +71,7 @@ flowchart TD
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/techieak2410/DevOps-project.git
+git clone https://github.com/techieak2410/devops-aws.git
 cd DevOps-project
 ```
 
